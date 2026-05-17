@@ -1,0 +1,9 @@
+Disease,Drug1,Drug2,Drug3,Drug_Type,Description
+Fever,Paracetamol,Ibuprofen,Aspirin,Pain Reliever,Used to reduce fever and body pain
+Diabetes,Metformin,Insulin,Glimepiride,Biguanide,Controls blood sugar levels
+Asthma,Salbutamol,Budesonide,Montelukast,Bronchodilator,Helps open airways in lungs
+Migraine,Sumatriptan,Ergotamine,Naproxen,Triptan,Treats migraine headaches
+Infection,Azithromycin,Amoxicillin,Ciprofloxacin,Antibiotic,Treats bacterial infections
+Cold,Cetirizine,Loratadine,Dextromethorphan,Antihistamine,Used for allergy and cold symptoms
+Pain,Ibuprofen,Diclofenac,Acetaminophen,NSAID,Reduces pain and inflammation
+Cancer,Cisplatin,Paclitaxel,Doxorubicin,Chemotherapy Drug,Used in cancer treatment
